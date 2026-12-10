@@ -23,9 +23,8 @@ permissions:
   contents: write
   issues: write
 
-concurrency:
-  group: sns-4koma-v2   # 11/10 に止まったまま消せない実行が古い枠をふさいでいるため、枠の名前を変更
-  cancel-in-progress: false
+# 同時実行の枠（concurrency）は使わない：GitHub側で「待機中」のまま固まり、取り消しも
+# できなくなることが 11/10・11/17・12/10 と続いたため（1日1回＋作り直しだけなので重なりはまれ）
 
 jobs:
   generate:
