@@ -166,7 +166,7 @@
   const REPO = `${owner}/${repoName}`;
   const API = `https://api.github.com/repos/${REPO}/issues?labels=${encodeURIComponent("4コマ")}&state=all&per_page=60&sort=created&direction=desc`;
 
-  document.getElementById("run-link").href = `https://github.com/${REPO}/actions/workflows/sns-4koma.yml`;
+  document.getElementById("run-link").href = `https://github.com/${REPO}/actions/workflows/sns-4koma-gen.yml`;
   document.getElementById("issues-link").href = `https://github.com/${REPO}/issues?q=label%3A4%E3%82%B3%E3%83%9E`;
 
   const $ = (id) => document.getElementById(id);
