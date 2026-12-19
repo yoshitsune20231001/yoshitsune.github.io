@@ -1,0 +1,216 @@
+{
+  "title": "流れ星のお願い",
+  "theme": "流れ星へのお願いと食いしん坊の空回り",
+  "location": "夜の小高い丘",
+  "location_en": "A quiet small hill above Omi Hachiman on a clear cold winter night. Frosty grass, a large tree stump, bare winter trees, distant warm town lights, faint silhouettes of old tiled roofs and the Hachiman-bori canal below, and a wide star-filled sky. Use the same setting for all four panels, changing camera angle and distance. Leave open space near the top for speech bubbles.",
+  "panels": [
+    {
+      "scene_ja": "夜の小高い丘。切り株に並んで座り、2匹が冬の星空を見上げている。たぬきは食べ物の想像でよだれを拭いている。",
+      "scene_en": "Wide shot on the small winter hill at night. the TANUKI and the NEKO (boy cat) sit side by side on a large tree stump, looking up at the starry sky. the TANUKI wipes drool with one paw, looking excited and hungry; the NEKO (boy cat) points calmly toward the sky. Frosty grass and distant Omi Hachiman lights below. Leave clear empty space at the top for speech bubbles.",
+      "lines": [
+        {
+          "speaker": "猫",
+          "text": "今夜は流れ星が見えるんだって。消える前に3回願い事を言うと叶うらしいよ"
+        },
+        {
+          "speaker": "たぬき",
+          "text": "3回も！？ ぼく、食べたいものが山ほどあるポン……！"
+        }
+      ]
+    },
+    {
+      "scene_ja": "夜空に大きな流れ星がキラッと走る。猫は指さし、たぬきは切り株から跳び上がって大慌て。",
+      "scene_en": "Dynamic low-angle shot from behind the tree stump, looking up into the huge starry sky. A large bright shooting star streaks across the sky with a sparkling trail. the NEKO (boy cat) leaps slightly and points at it with a surprised face. the TANUKI jumps high off the stump, arms flailing, mouth wide open in panic. Winter hill and bare trees frame the scene. Leave space near the top for speech bubbles.",
+      "lines": [
+        {
+          "speaker": "猫",
+          "text": "あ、流れた！"
+        },
+        {
+          "speaker": "たぬき",
+          "text": "うわああ！ 来たポーーーン！！"
+        }
+      ]
+    },
+    {
+      "scene_ja": "2匹が目をぎゅっと閉じて願い事を唱える。たぬきは手を合わせて早口で大混乱、猫は落ち着いて素早く済ませている。",
+      "scene_en": "Medium close shot on the frosty hill. the TANUKI kneels in a hurry with paws pressed together, eyes squeezed shut, body shaking, sweat drops flying, imagining many foods around him as faint thought icons. the NEKO (boy cat) stands beside him calmly with eyes closed, paws together, making three quick neat praying motions. The shooting star trail is fading overhead. Leave clean space near the top for speech bubbles.",
+      "lines": [
+        {
+          "speaker": "たぬき",
+          "text": "えーっと、あつあつのラーメン！ あまーい焼き芋！ それから大盛りハンバーグにプリンも……！！"
+        },
+        {
+          "speaker": "猫",
+          "text": "（……！……！……！）"
+        }
+      ]
+    },
+    {
+      "scene_ja": "流れ星が消えて、夜空はシーンとしている。たぬきは地面に手をついてガックリ、猫は余裕で腕組みしている。",
+      "scene_en": "Comedic final panel, slightly pulled-back shot. The shooting star is gone; the sky is still and quiet. the TANUKI has collapsed forward onto the frosty ground with both paws down, shoulders slumped in despair, his Million Ryo charm hanging forward. the NEKO (boy cat) stands next to him with arms folded, smug and satisfied. Small puffs of cold breath appear in the winter air, with distant town lights below. Leave open space at the top for speech bubbles.",
+      "lines": [
+        {
+          "speaker": "たぬき",
+          "text": "メニュー考えてたら、1回も言えなかったポン……"
+        },
+        {
+          "speaker": "猫",
+          "text": "ぼくはバッチリ3回。『たぬきのつまみ食い禁止』"
+        },
+        {
+          "speaker": "たぬき",
+          "text": "ぼくの食の自由がーっ！！"
+        }
+      ]
+    }
+  ],
+  "moral": "願い事は、急ぐほど本音が見えるもの。\n小さな約束が、明日の福を守ってくれる。",
+  "hook_line1": "流れ星が来たのに、",
+  "hook_line2": "願いは…\nメニュー!?",
+  "moral_short": "願いは短く",
+  "closing_line": "小さな約束も福。",
+  "title_card_scene_en": "Vertical title card scene. On a clear cold winter night hill overlooking Omi Hachiman, the TANUKI and the NEKO (boy cat) smile brightly while holding glowing star-shaped wish cards. A large friendly shooting star arcs across the sky above them, frosty grass sparkles, and distant old-town lights and canal silhouettes create a warm Omi Hachiman atmosphere. Cheerful, bright, seasonal winter feeling, with space for a title.",
+  "note_header_scene_en": "Horizontal note header scene with the same warm winter-night mood. the TANUKI and the NEKO (boy cat) stand on a small hill above Omi Hachiman, smiling and holding glowing star-shaped wish cards. A shooting star crosses the wide sky, frosty grass shines, and distant tiled rooftops and Hachiman-bori canal silhouettes stretch across the background. Leave calm open space for article title text.",
+  "x_post": "「あ、流れた！」\n「えーっと、あつあつのラーメン！」\n「ぼくはバッチリ3回。『たぬきのつまみ食い禁止』」\n「ぼくの食の自由がーっ！！」\n\n願い事は、急ぐほど本音が出るもの。\n小さな約束も、福を守ってくれるのかもしれません。",
+  "x_reply": "信楽焼のたぬき×招き猫「福合わせたぬき猫」の4コマ、第28話です🌠🦝🐱\n生みの親のご主人の物語はこちら👇\nオンラインショップにて販売中です（プロフィールのリンクから）。",
+  "instagram_reel_caption": "流れ星に願うはずが、メニュー発表に!?🌠\n\nこんにちは、福合わせたぬき猫です❄️\n\n「今夜は流れ星が見えるんだって」\n「あ、流れた！」\n「えーっと、あつあつのラーメン！」\n\n消える前に3回言うはずが、\n食べたいものを考えているうちに……。\n\n願い事って、急ぐほど\n本音が出てしまうものかも🍀\n\n━━━━━━━\n\n📌 クスッとしたら保存してね🐾\n\n福合わせたぬき猫は\nオンラインショップで販売中。\n右手で金運💰左手で良縁🤝\nプロフィールのリンクから会いに来てね✨",
+  "instagram_post_caption": "「流れ星にお願いするはずが、食べたいもの大会に!?」\n\nこんにちは、福合わせたぬき猫です❄️\n\n冬の夜、小高い丘で\n流れ星を待っていたぼくたち。\n\n「今夜は流れ星が見えるんだって」\n「消える前に3回願い事を言うと叶うらしいよ」\n\nところが、いざ星が流れたら……\n\n「えーっと、あつあつのラーメン！」\n「あまーい焼き芋！」\n「それから大盛りハンバーグにプリンも……！！」\n\n願い事を言う前に、\nメニューを考えて終わってしまいました🌠\n\nそして猫の願いは、まさかの\n「たぬきのつまみ食い禁止」。\n\n願い事は、急ぐほど本音が見えるもの。\n小さな約束が、明日の福を守ってくれるのかもしれません🍀\n\nみなさまにも今日ひとつ、\n夜空にきらっと光るような\n小さな福が訪れますように。\n\n━━━━━━━\n\n📌 クスッとしたら、保存して✨\n\n福合わせたぬき猫は\nオンラインショップで販売中。\n右手で金運💰左手で良縁🤝\nプロフィールのリンクから会いに来てね🐾",
+  "tiktok_caption": "流れ星に願うはずが…メニュー発表!?🌠\n「ラーメン！焼き芋！ハンバーグにプリンも…！！」\n結果、猫の願いは“つまみ食い禁止”😂\n小さな約束も福🍀 プロフィールのリンクから✨",
+  "facebook_post": "信楽焼のたぬき×招き猫「福合わせたぬき猫」の4コマ、第28話です🌠\n\n「今夜は流れ星が見えるんだって」\n「あ、流れた！」\n「えーっと、あつあつのラーメン！」\n「ぼくはバッチリ3回。『たぬきのつまみ食い禁止』」\n\n消える前に願い事を言うはずが、食べたいものを考えているうちに終わってしまったたぬき。\n願い事は、急ぐほど本音が見えるものですね。\n小さな約束も、明日の福を守ってくれるのかもしれません。\n\nオンラインショップはこちら",
+  "story_text": "新作4コマ公開！",
+  "tiktok_pinned_comment": "流れ星に3回お願いできるなら、みなさんは何を願いますか？🌠 ショップはプロフィールのリンクから✨",
+  "youtube_title": "流れ星に願うはずが、メニュー発表!? 福合わせたぬき猫4コマ第28話 #shorts",
+  "youtube_description": "信楽焼のたぬき×招き猫「福合わせたぬき猫」の4コマ・第28話。\n\n冬の夜、小高い丘で流れ星を待つ2匹。\n「消える前に3回願い事を言うと叶うらしいよ」\n「あ、流れた！」\n「えーっと、あつあつのラーメン！ あまーい焼き芋！」\n\n願い事のはずが、食べたいものを考えているうちに星は消えて……。\n猫の願いはまさかの「たぬきのつまみ食い禁止」。\n\n願い事は、急ぐほど本音が見えるもの。\n小さな約束も、明日の福を守ってくれるのかもしれません。\n\nたぬきの八相縁起と、招き猫の招き。お互いの福を“合わせ持つ”から、福合わせ。\n\n右手で金運💰 左手で良縁🤝\n縁起物「福合わせたぬき猫」の4コマ・第28話です。\n\n福合わせたぬき猫は、オンラインショップにて販売中です👇\n（プロフィール・概要欄のリンクから）",
+  "youtube_tags": [
+    "福合わせたぬき猫",
+    "信楽焼",
+    "招き猫",
+    "たぬき",
+    "縁起物",
+    "流れ星",
+    "願い事",
+    "4コマ漫画",
+    "開運",
+    "癒し",
+    "よしつねの秘密基地"
+  ],
+  "youtube_pinned_comment": "流れ星に3回お願いするなら、何をお願いしますか？🌠 見てくださってありがとうございます🦝🐱\n\n▼オンラインショップにて販売中（プロフィール・概要欄のリンクから）",
+  "note_title": "流れ星にお願いするはずが、食べたいものを考えて終わってしまった話",
+  "note_body": "こんにちは。よしつねの秘密基地の義恒(よしつね)です。\n\n信楽焼のたぬきと招き猫を掛け合わせた「福合わせたぬき猫」。\n4コマ漫画も、今回で第28話になりました。\n\n今日は、冬の夜空を見上げる、ちょっと食いしん坊な話です。\n\n\n■ 流れ星が見える夜\n\n冬の小高い丘。\nたぬきと猫は、切り株に並んで座って夜空を見上げています。\n\n「今夜は流れ星が見えるんだって。消える前に3回願い事を言うと叶うらしいよ」\n\n〔①コマ目の画像〕\n\nそれを聞いたたぬきは、もう頭の中が食べたいものでいっぱい。\nよだれを拭きながら、そわそわしています。\n\n\n■ 「あ、流れた！」\n\nそのとき、夜空にキラッと大きな流れ星が走りました。\n\n「あ、流れた！」\n「うわああ！ 来たポーーーン！！」\n\n〔②コマ目の画像〕\n\n待っていたはずなのに、いざ来ると大慌て。\n流れ星は、思ったよりずっと早いものです。\n\n\n■ 願い事のはずが、メニューに\n\n2匹は目をぎゅっと閉じて、願い事を唱えます。\n\n猫は落ち着いて、パパッと3回。\n一方たぬきは……。\n\n「えーっと、あつあつのラーメン！ あまーい焼き芋！ それから大盛りハンバーグにプリンも……！！」\n\n〔③コマ目の画像〕\n\n願い事を言うつもりが、いつのまにか食べたいもののメニュー発表に。\nラーメン、焼き芋、ハンバーグ、プリン。\nどれもおいしそうですが、流れ星は待ってくれません。\n\n\n■ 猫のお願い\n\n流れ星が消え、夜空はシーンと静かになりました。\n\n「メニュー考えてたら、1回も言えなかったポン……」\n\nがっくりするたぬき。\nすると猫は、フフンと余裕の腕組み。\n\n「ぼくはバッチリ3回。『たぬきのつまみ食い禁止』」\n「ぼくの食の自由がーっ！！」\n\n〔④コマ目の画像〕\n\n思わず、笑ってしまいました。\nたぬきにとっては大事件ですが、猫にとっては大事なお願いだったのかもしれません。\n\n願い事は、急いでいるときほど本音が出るもの。\nたぬきの本音は「おいしいものを食べたい」。\n猫の本音は「つまみ食いをやめてほしい」。\n\nどちらも、なんだか2匹らしい願いです。\n\n大きな夢も素敵ですが、\n目の前の誰かと気持ちよく過ごすための小さな約束も、\nきっと大切な福のひとつ。\n\n夜空に流れる一瞬の光が、\nそんな小さな気づきを残してくれたような気がします。\n\nみなさまにも今日、\n流れ星みたいにきらっと光る小さな福が、そっと訪れますように。\n\n福合わせたぬき猫と一緒に、皆さまに福が訪れますように。\n\nよしつねの秘密基地　義恒スタッフ一同",
+  "extra_hashtags": [
+    "#流れ星",
+    "#冬の夜"
+  ],
+  "episode": 28,
+  "date": "2026-12-20",
+  "post_date": "2026-12-21",
+  "dir": "sns/output/2026-12-20",
+  "release_tag": "ep28-2026-12-20",
+  "media": [
+    "carousel_0_cover.jpg",
+    "carousel_1.jpg",
+    "carousel_2.jpg",
+    "carousel_3.jpg",
+    "carousel_4.jpg",
+    "manga.jpg",
+    "note_header.jpg",
+    "panel1.jpg",
+    "panel2.jpg",
+    "panel3.jpg",
+    "panel4.jpg",
+    "reel_instagram.mp4",
+    "reel_tiktok.mp4",
+    "reel_x.mp4",
+    "reel_youtube.mp4",
+    "story.jpg",
+    "title_card.jpg"
+  ],
+  "hashtags": {
+    "x": [
+      "#招き猫",
+      "#信楽焼",
+      "#縁起物"
+    ],
+    "instagram": [
+      "#福合わせたぬき猫",
+      "#招き猫",
+      "#縁起物",
+      "#4コマ漫画",
+      "#よしつねの秘密基地"
+    ],
+    "youtube": [
+      "#福合わせたぬき猫",
+      "#信楽焼",
+      "#招き猫",
+      "#たぬき",
+      "#縁起物",
+      "#4コマ漫画",
+      "#shorts"
+    ],
+    "facebook": [
+      "#福合わせたぬき猫",
+      "#信楽焼",
+      "#招き猫",
+      "#縁起物"
+    ],
+    "tiktok": [
+      "#福合わせたぬき猫",
+      "#信楽焼",
+      "#招き猫",
+      "#たぬき",
+      "#縁起物",
+      "#4コマ漫画",
+      "#開運",
+      "#おすすめにのりたい",
+      "#fyp",
+      "#japan",
+      "#luckycat"
+    ]
+  },
+  "product_tag": "福合わせたぬき猫",
+  "schedule": [
+    {
+      "sns": "YouTubeショート",
+      "day": "当日",
+      "time": "18:00"
+    },
+    {
+      "sns": "TikTok",
+      "day": "当日",
+      "time": "19:00"
+    },
+    {
+      "sns": "インスタ（リール）",
+      "day": "当日",
+      "time": "20:00"
+    },
+    {
+      "sns": "Facebook",
+      "day": "当日",
+      "time": "20:00"
+    },
+    {
+      "sns": "ストーリーズ",
+      "day": "当日",
+      "time": "20:05"
+    },
+    {
+      "sns": "X",
+      "day": "当日",
+      "time": "21:00"
+    },
+    {
+      "sns": "note",
+      "day": "当日",
+      "time": "23:00"
+    },
+    {
+      "sns": "インスタ（カルーセル）",
+      "day": "当日",
+      "time": "12:00"
+    }
+  ],
+  "status": "承認待ち",
+  "mock": false
+}
