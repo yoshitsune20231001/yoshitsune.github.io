@@ -83,11 +83,41 @@ def x_upload_video(s, body: bytes) -> str:
     return mid
 
 
+def x_len(text: str) -> int:
+    """Xの文字数（日本語・絵文字は2、英数字は1、URLは23として数える）。"""
+    import re
+    n = 0
+    for part in re.split(r"(https?://\S+)", text):
+        if part.startswith("http"):
+            n += 23
+            continue
+        for ch in part:
+            o = ord(ch)
+            n += 1 if (o <= 4351 or 8192 <= o <= 8205 or 8208 <= o <= 8223 or 8242 <= o <= 8247) else 2
+    return n
+
+
+def fit_x(body: str, tags: str, limit: int = 280) -> str:
+    """無料アカウントの上限（280）に収まるよう、台詞の行から順に削り、最後は末尾を切る。"""
+    lines = body.strip().split("\n")
+    make = lambda ls: f"{chr(10).join(ls).strip()}\n\n{tags}".strip()
+    while x_len(make(lines)) > limit and any(ln.startswith("「") for ln in lines):
+        q = [i for i, ln in enumerate(lines) if ln.startswith("「")]
+        cand = q[:-1] or q  # オチ（最後の台詞）はなるべく残し、長い台詞から削る
+        lines.pop(max(cand, key=lambda i: x_len(lines[i])))
+    text = make(lines)
+    while x_len(text) > limit:
+        lines[-1] = lines[-1][:-2] + "…" if len(lines[-1]) > 2 else ""
+        lines = [ln for ln in lines if ln] or [""]
+        text = make(lines)
+    return text
+
+
 def post_x(post, repo, tag, cfg):
     s = x_session()
     mid = x_upload_video(s, download(repo, tag, "reel_x.mp4"))
     tags = " ".join(post.get("hashtags", {}).get("x", []))
-    text = f"{post['x_post'].strip()}\n\n{tags}".strip()
+    text = fit_x(post["x_post"], tags)
     main = x_check(s.post("https://api.x.com/2/tweets", json={"text": text, "media": {"media_ids": [mid]}}), "本ポスト")["data"]["id"]
     reply = "\n".join([post["x_reply"].strip(), *cfg.get("reply_links", [])])
     note = ""
